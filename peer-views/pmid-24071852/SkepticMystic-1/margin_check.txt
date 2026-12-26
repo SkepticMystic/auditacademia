@@ -1,0 +1,15 @@
+LUAD: at ploidy 3.03, about 140 of 292 tumours lie above it and 181 have purity below 0.531; forced crossings about 29 (report 27)
+LUSC: at ploidy 2.97, about 143 of 261 tumours lie above it and 148 have purity below 0.521; forced crossings about 30 (report 30)
+
+later release, tumours with paired purity and ploidy: share put above 1.30, below 0.70 (observed ratio 1, target 1)
+  BLCA   401 tumours   33.2%   0.5%
+  BRCA  1049 tumours   24.2%   0.7%
+  CRC    609 tumours   16.1%   0.0%
+  GBM    561 tumours    4.1%   0.2%
+  HNSC   515 tumours   28.9%   0.6%
+  KIRC   501 tumours   14.2%   0.2%
+  LUAD   506 tumours   44.9%   4.0%
+  LUSC   496 tumours   33.5%   3.2%
+  OV     557 tumours    9.5%   0.0%
+  UCEC   531 tumours    5.3%   0.0%
+  at the 2013 lineage sizes: 723 of 3847 above 1.30 and 29 below 0.70 (report's lower bound above 1.30: 54 to 57)

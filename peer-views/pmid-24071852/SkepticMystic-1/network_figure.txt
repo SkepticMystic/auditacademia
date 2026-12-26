@@ -1,0 +1,8 @@
+nodes read: 43 ; names not in Peak_IDs: []
+listed edges 108; both ends drawn 87; listed edges seen as lines 60; line-like pairs not listed 24: [('17q21.33', 'TUBD1'), ('17q25.1', 'MCL1'), ('1q23.3', 'RB1'), ('20q13.33', 'KDM2A'), ('8q24.3', 'CDKN2A'), ('8q24.3', 'NEDD9'), ('8q24.3', 'ZNF217'), ('BDH1', 'CCNE1'), ('BDH1', 'KDM2A'), ('BPTF', 'IGF1R'), ('BPTF', 'INTS4'), ('BRCA1', 'CCND1')]
+first 63 by q: components (nodes) [43, 3]; largest has 61 edges and 43 nodes; same node set as figure: True; max q 0.177835, next 0.180475
+  largest-component edges not seen as lines: [('CCND1', 'NEDD9', 0.87)]
+  lines seen that are listed but outside it: []
+CDKN2A links: drawn 5 ; all listed 15 ; both ends <25 genes 14 ; text says 14
+Fig. 3a image (2099, 1624, 3)
+  strongest row periodicity over the grid height (rows per grid): [(np.float64(140.0), 8486), (np.float64(140.5), 5350), (np.float64(139.5), 5120), (np.float64(141.5), 2510), (np.float64(138.5), 2394)] ; strength at 84: 269

@@ -1,0 +1,61 @@
+== Supplementary Table 1 ==
+lineage sums: considered, QC pass, amp peaks, del peaks, ABSOLUTE run, called, doubled = [4957, 4934, 255, 376, 4670, 3847, 1536]
+pan-cancer row                                                                       = [4957, 4934, 34, 50, 4670, 3847, 1536]
+cancers analysed                                                           printed 4934           rebuilt 4934
+purity/ploidy called                                                       printed 3847           rebuilt 3847
+whole-genome doubling, called cancers                                      printed 37%            rebuilt 1536/3847 = 39.9272%
+  same numerator over called + 194 AML that passed QC                      printed 37%            rebuilt 38.0104%
+  same numerator over called + 200 AML considered                          printed 37%            rebuilt 37.9540%
+  unweighted mean of the 10 lineage fractions                              printed 37%            rebuilt 42.7579%
+  numerator needed for a rounded 37% of 3847: 1405 to 1442
+ABSOLUTE applied to N cancers (Methods 1)                                  printed 4870           rebuilt 4670
+largest lineage 'samples for breast cancer'                                printed 880            rebuilt considered 880, QC pass 872
+
+== Supplementary Table 2 ==
+amplified / deleted peaks                                                  printed 70 / 70        rebuilt 70 / 70
+all q < 0.25                                                               printed yes            rebuilt True
+median genes per amplified peak                                            printed 3              rebuilt 3.0
+median genes per deleted peak                                              printed 4              rebuilt 4.0
+amplified / deleted peaks with <25 genes                                   printed 60 / 52        rebuilt 60 / 52
+amplified peaks marked known (K)                                           printed 24 (also 23)   rebuilt 23
+deleted peaks marked known (K)                                             printed 12 (+2 large)  rebuilt 17: CDKN2A[4], STK11[7], PARK2[1], ARID1A[2], PTEN[2], RB1[2], FAT1[1], NF1[5], 5q15[156], MLL3[1], IKZF2[4], 11q23.1[84], BRCA1[2], 9q34.3[94], CDKN1B[5], 2p25.3[86], SMAD4[3]
+regions without a known target                                             printed 102            rebuilt 140-23-17 = 100
+  text arithmetic: 140-24-12-2 = 102 ; 140-23-12-2 = 103 ; 140-23-12 = 105
+amplified, <25 genes, no known target                                      printed 37             rebuilt 37
+  of these with an epigenetic gene (E)                                     printed 13             rebuilt 13: WHSC1L1, KAT6A, KDM5A, PARP10, PHF12, PAF1, BRD4, KAT6B, NSD1, CBX8, BPTF, KDM2A, PHF3
+  of these with a mitochondrial gene (M)                                   printed 10             rebuilt 10
+  all amplified peaks with E: 17 ; all deleted peaks with E: 16
+deleted, <25 genes, no known TSG, no large gene                            printed 21             rebuilt 21
+deleted peaks with one of the 100 largest genes (L)                        printed 22             rebuilt 22
+peaks with a listed mutated gene                                           printed 50             rebuilt 50
+  without known target                                                     printed 23             rebuilt 26
+  with <25 genes                                                           printed 32             rebuilt 32
+distinct mutated genes / two-gene peaks                                    printed 35 / 3         rebuilt 65 / 10 (peaks with >2: 2)
+  mutated genes in <25-gene peaks: 35 ; amp/del peaks with a mutated gene: 21 / 29
+
+== Supplementary Table 3 ==
+peaks per lineage (amp, del): {'BLCA': (25, 29), 'BRCA': (34, 45), 'CRC': (32, 52), 'GBM': (27, 44), 'HNSC': (34, 48), 'KIRC': (19, 32), 'LAML': (3, 22), 'LUAD': (32, 42), 'LUSC': (34, 48), 'OV': (35, 38), 'UCEC': (47, 48)}
+lineage peaks in total                                                     printed 770            rebuilt 770
+median per lineage; min; max                                               printed 74; 25; 95     rebuilt 74; ('LAML', 25); ('UCEC', 95)
+amplified : deleted                                                        printed 42 : 58        rebuilt 41.8 : 58.2
+median width, lineage vs pan-cancer (Mb)                                   printed 1.4 vs 0.7     rebuilt 1.48 vs 0.73
+lineage peaks meeting a same-direction peak in another lineage             printed 84%            rebuilt 650/770 = 84.4%
+  same, ignoring direction                                                 printed 84%            rebuilt 710/770 = 92.2%
+lineage peaks meeting a pan-cancer peak                                    printed 65%            rebuilt 498/770 = 64.7%
+lineage peaks not in the pan-cancer analysis                               printed 229            rebuilt 272 peaks (0.35*770 = 269.5)
+
+== Supplementary Table 4 ==
+sheets: ['Peak IDs', 'Anti correlations all SCNAs', 'Anti correlations high level', 'Correlations all SCNAs', 'Correlations high level', 'Anticorrelates with WGD', 'Correlates with WGD']
+Anti correlations all SCNAs rows                                           printed 396            rebuilt 396; q max 0.254714; q>=0.25: 29; duplicates 0
+Correlations all SCNAs rows                                                printed 40             rebuilt 40; q max 0.252167; q>=0.25: 2; duplicates 0
+Anti correlations high level rows                                          printed 108            rebuilt 108; q max 0.246528; q>=0.25: 0; duplicates 0
+Correlations high level rows                                               printed 3              rebuilt 3; q max 0.175743; q>=0.25: 0; duplicates 0
+regions with <25 genes: 112; pairs 6216; pairs on different chromosomes 5906
+anticorrelated share of pairs, all SCNAs                                   printed 7%             rebuilt 6.71%
+positively correlated share, all SCNAs                                     printed <1%            rebuilt 0.68%
+high level: anti / positive share of 1094                                  printed 10% / <1%      rebuilt 9.9% / 0.27%
+  edges touching a region with >=25 genes: 10 ; same-chromosome edges: 0
+  all: regions with <3 partners 28; with 0 partners 4; of <3: large 12, known 5; large among 112: 21; known: 36; CDKN2A degree 9; max [(6, 34), (32, 26), (26, 26), (55, 25)]
+  high: regions with <3 partners 83; with 0 partners 51; of <3: large 21, known 22; large among 112: 21; known: 36; CDKN2A degree 15; max [(71, 15), (1, 13), (3, 12), (6, 11)]
+  text prints '28 regions', '10 of 28', then 'five of 35 such regions'
+  fold overlap 100/43.4 = 2.304

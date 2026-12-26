@@ -1,0 +1,14 @@
+lineage intervals 770 pooled 140
+cross the p/q split: 59 ; longer than either arm: 8 ; whole chromosome: 6
+  reciprocal share >= 0: 650/770
+  reciprocal share >= 0.1: 525/770
+  reciprocal share >= 0.25: 452/770
+  reciprocal share >= 0.5: 343/770
+  reciprocal share >= 0.75: 246/770
+hits that rest only on whole-chromosome partners: 14
+leave one lineage out (any overlap): {np.str_('BLCA'): np.float64(82.26), np.str_('BRCA'): np.float64(83.21), np.str_('CRC'): np.float64(82.8), np.str_('GBM'): np.float64(83.4), np.str_('HNSC'): np.float64(81.25), np.str_('KIRC'): np.float64(84.14), np.str_('LAML'): np.float64(82.82), np.str_('LUAD'): np.float64(82.76), np.str_('LUSC'): np.float64(82.12), np.str_('OV'): np.float64(82.93), np.str_('UCEC'): np.float64(82.07)}
+no pooled overlap: 272; points needed to stab them: 229; merged chains: 227   (paper: 229)
+  any, crossing fixed      observed 650/770, shuffled mean 500.73, max 539, draws >= observed 0/20000
+  any, crossing dropped    observed 561/711, shuffled mean 379.89, max 428, draws >= observed 0/20000
+  half, crossing fixed     observed 343/770, shuffled mean 124.82, max 166, draws >= observed 0/20000
+  half, crossing dropped   observed 298/711, shuffled mean 77.66, max 119, draws >= observed 0/20000

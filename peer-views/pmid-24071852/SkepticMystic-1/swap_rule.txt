@@ -1,0 +1,84 @@
+LUAD: 484 primary tumours, 3000000 proposed swaps, seed 1; mean focal gain 6.4%, loss 7.6% of markers
+standard shuffle                  
+    gain: mean curve gap 1.56 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.05
+    loss: mean curve gap 2.00 pts, max sample 18% (obs 37%), top-5% share 0.10 (obs 0.16), r with own baseline 0.05
+signed, T_end 0.0001, final sum 9536.7 accepted 0.019
+    gain: mean curve gap 1.59 pts, max sample 18% (obs 27%), top-5% share 0.11 (obs 0.16), r with own baseline 0.12
+    loss: mean curve gap 1.97 pts, max sample 18% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.13
+signed, T_end 0.01, final sum 1472.4 accepted 0.012
+    gain: mean curve gap 1.43 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+    loss: mean curve gap 1.48 pts, max sample 23% (obs 37%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+signed, T_end 1, final sum 1472.4  accepted 0.012
+    gain: mean curve gap 1.43 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+    loss: mean curve gap 1.48 pts, max sample 23% (obs 37%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+signed, change rule, T_end 1000, final sum -491.6 accepted 0.128
+    gain: mean curve gap 4.76 pts, max sample 74% (obs 27%), top-5% share 0.38 (obs 0.16), r with own baseline 0.88
+    loss: mean curve gap 5.92 pts, max sample 70% (obs 37%), top-5% share 0.37 (obs 0.16), r with own baseline 0.89
+absolute, T_end 0.0001, final sum 9849.8 accepted 0.019
+    gain: mean curve gap 1.38 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.17
+    loss: mean curve gap 1.80 pts, max sample 23% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.02
+absolute, T_end 0.01, final sum 2203.5 accepted 0.012
+    gain: mean curve gap 1.42 pts, max sample 17% (obs 27%), top-5% share 0.11 (obs 0.16), r with own baseline 0.15
+    loss: mean curve gap 1.73 pts, max sample 20% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.13
+absolute, T_end 1, final sum 2203.5 accepted 0.012
+    gain: mean curve gap 1.42 pts, max sample 17% (obs 27%), top-5% share 0.11 (obs 0.16), r with own baseline 0.15
+    loss: mean curve gap 1.73 pts, max sample 20% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.13
+absolute, change rule, T_end 1000, final sum 4.5 accepted 0.094
+    gain: mean curve gap 0.02 pts, max sample 26% (obs 27%), top-5% share 0.16 (obs 0.16), r with own baseline 1.00
+    loss: mean curve gap 0.03 pts, max sample 35% (obs 37%), top-5% share 0.16 (obs 0.16), r with own baseline 1.00
+KIRC: 330 primary tumours, 3000000 proposed swaps, seed 1; mean focal gain 2.0%, loss 2.6% of markers
+standard shuffle                  
+    gain: mean curve gap 0.29 pts, max sample 11% (obs 15%), top-5% share 0.18 (obs 0.24), r with own baseline -0.01
+    loss: mean curve gap 0.40 pts, max sample 12% (obs 20%), top-5% share 0.17 (obs 0.22), r with own baseline 0.05
+signed, T_end 0.0001, final sum 9641.8 accepted 0.015
+    gain: mean curve gap 0.22 pts, max sample 10% (obs 15%), top-5% share 0.19 (obs 0.24), r with own baseline 0.23
+    loss: mean curve gap 0.27 pts, max sample 12% (obs 20%), top-5% share 0.18 (obs 0.22), r with own baseline 0.19
+signed, T_end 0.01, final sum 414.4 accepted 0.009
+    gain: mean curve gap 0.25 pts, max sample 13% (obs 15%), top-5% share 0.21 (obs 0.24), r with own baseline 0.48
+    loss: mean curve gap 0.18 pts, max sample 15% (obs 20%), top-5% share 0.19 (obs 0.22), r with own baseline 0.44
+signed, T_end 1, final sum 414.4   accepted 0.009
+    gain: mean curve gap 0.25 pts, max sample 13% (obs 15%), top-5% share 0.21 (obs 0.24), r with own baseline 0.48
+    loss: mean curve gap 0.18 pts, max sample 15% (obs 20%), top-5% share 0.19 (obs 0.22), r with own baseline 0.44
+signed, change rule, T_end 1000, final sum -399.5 accepted 0.234
+    gain: mean curve gap 1.27 pts, max sample 53% (obs 15%), top-5% share 0.56 (obs 0.24), r with own baseline 0.85
+    loss: mean curve gap 2.18 pts, max sample 59% (obs 20%), top-5% share 0.58 (obs 0.22), r with own baseline 0.87
+absolute, T_end 0.0001, final sum 9246.6 accepted 0.015
+    gain: mean curve gap 0.18 pts, max sample 11% (obs 15%), top-5% share 0.21 (obs 0.24), r with own baseline 0.34
+    loss: mean curve gap 0.24 pts, max sample 15% (obs 20%), top-5% share 0.19 (obs 0.22), r with own baseline 0.20
+absolute, T_end 0.01, final sum 1057.7 accepted 0.009
+    gain: mean curve gap 0.21 pts, max sample 12% (obs 15%), top-5% share 0.20 (obs 0.24), r with own baseline 0.42
+    loss: mean curve gap 0.43 pts, max sample 9% (obs 20%), top-5% share 0.16 (obs 0.22), r with own baseline 0.33
+absolute, T_end 1, final sum 1057.7 accepted 0.009
+    gain: mean curve gap 0.21 pts, max sample 12% (obs 15%), top-5% share 0.20 (obs 0.24), r with own baseline 0.42
+    loss: mean curve gap 0.43 pts, max sample 9% (obs 20%), top-5% share 0.16 (obs 0.22), r with own baseline 0.33
+absolute, change rule, T_end 1000, final sum 11.2 accepted 0.162
+    gain: mean curve gap 0.03 pts, max sample 15% (obs 15%), top-5% share 0.24 (obs 0.24), r with own baseline 1.00
+    loss: mean curve gap 0.04 pts, max sample 17% (obs 20%), top-5% share 0.21 (obs 0.22), r with own baseline 0.99
+LUAD: 484 primary tumours, 3000000 proposed swaps, seed 2; mean focal gain 6.4%, loss 7.6% of markers
+standard shuffle                  
+    gain: mean curve gap 1.66 pts, max sample 16% (obs 27%), top-5% share 0.11 (obs 0.16), r with own baseline 0.01
+    loss: mean curve gap 2.09 pts, max sample 20% (obs 37%), top-5% share 0.10 (obs 0.16), r with own baseline 0.08
+signed, T_end 0.0001, final sum 9736.7 accepted 0.019
+    gain: mean curve gap 1.43 pts, max sample 21% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.02
+    loss: mean curve gap 1.68 pts, max sample 22% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.02
+signed, T_end 0.01, final sum 1833.0 accepted 0.012
+    gain: mean curve gap 1.36 pts, max sample 20% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.17
+    loss: mean curve gap 1.53 pts, max sample 25% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.24
+signed, T_end 1, final sum 1833.0  accepted 0.012
+    gain: mean curve gap 1.36 pts, max sample 20% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.17
+    loss: mean curve gap 1.53 pts, max sample 25% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.24
+signed, change rule, T_end 1000, final sum -491.5 accepted 0.128
+    gain: mean curve gap 4.78 pts, max sample 73% (obs 27%), top-5% share 0.38 (obs 0.16), r with own baseline 0.87
+    loss: mean curve gap 5.91 pts, max sample 72% (obs 37%), top-5% share 0.37 (obs 0.16), r with own baseline 0.89
+absolute, T_end 0.0001, final sum 9837.9 accepted 0.017
+    gain: mean curve gap 1.39 pts, max sample 20% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.10
+    loss: mean curve gap 1.89 pts, max sample 23% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.13
+absolute, T_end 0.01, final sum 2508.1 accepted 0.011
+    gain: mean curve gap 1.40 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+    loss: mean curve gap 1.79 pts, max sample 19% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.22
+absolute, T_end 1, final sum 2508.1 accepted 0.011
+    gain: mean curve gap 1.40 pts, max sample 19% (obs 27%), top-5% share 0.12 (obs 0.16), r with own baseline 0.18
+    loss: mean curve gap 1.79 pts, max sample 19% (obs 37%), top-5% share 0.11 (obs 0.16), r with own baseline 0.22
+absolute, change rule, T_end 1000, final sum 3.9 accepted 0.094
+    gain: mean curve gap 0.02 pts, max sample 27% (obs 27%), top-5% share 0.16 (obs 0.16), r with own baseline 1.00
+    loss: mean curve gap 0.02 pts, max sample 35% (obs 37%), top-5% share 0.16 (obs 0.16), r with own baseline 1.00

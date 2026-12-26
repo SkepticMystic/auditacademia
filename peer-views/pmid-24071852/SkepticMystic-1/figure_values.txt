@@ -1,0 +1,45 @@
+== Supplementary Fig. 1e: fraction of focal events before WGD ==
+  OV    deletions 0.326 amplifications 0.355
+  BLCA  deletions 0.384 amplifications 0.381
+  COAD  deletions 0.438 amplifications 0.413
+  LUAD  deletions 0.476 amplifications 0.411
+  UCEC  deletions 0.413 amplifications 0.496
+  HNSC  deletions 0.500 amplifications 0.449
+  LUSC  deletions 0.472 amplifications 0.498
+  BRCA  deletions 0.505 amplifications 0.512
+  KIRC  deletions 0.578 amplifications 0.548
+  GBM   deletions 0.575 amplifications 0.602
+  Pearson r = 0.845 (r squared 0.715, p 0.0021); Spearman 0.830; printed R=0.64
+
+== Supplementary Fig. 4f: high-level PPI overlap in permuted networks ==
+  bars 36; plotted permutations 10015; mean 12.09
+  bin: count   0:3, 1:8, 2:53, 3:82, 4:201, 5:341, 6:420, 7:597, 8:707, 9:835, 10:800, 11:857, 12:879, 13:745, 14:682, 15:551, 16:476, 17:423, 18:328, 19:241, 20:243, 21:154, 22:103, 23:73, 24:76, 25:51, 26:26, 27:20, 28:13, 29:8, 30:10, 31:2, 32:2, 34:2, 36:1, 37:1
+  share of permutations with >= 24 overlaps: 0.0213
+  share of permutations with >= 25 overlaps: 0.0137
+  share of permutations with >= 26 overlaps: 0.0086
+  share of permutations with >= 27 overlaps: 0.0060
+  share of permutations with >= 28 overlaps: 0.0040
+  printed: arrow at 25, p=0.006
+
+== Supplementary Fig. 2d scatter (axes: SCNA rate, chromothripsis rate; labels read with pdftotext -bbox) ==
+   {'GBM': (29.7, 0.157), 'BRCA': (66.9, 0.062), 'LUAD': (59.9, 0.047), 'UCEC': (46.1, 0.015), 'HNSC': (45.1, 0.007), 'KIRC': (13.9, 0.004), 'OV': (99.5, 0.034), 'BLCA': (73.7, 0.03), 'COAD': (34.3, 0.027), 'LUSC': (65.8, 0.012)}
+  Pearson r = -0.116, two-sided p = 0.750 (n=10); printed r=0.13, p=0.3
+  r=0.13 with n=10: two-sided p 0.720, one-sided 0.360
+  r=0.13 with n=11: two-sided p 0.703, one-sided 0.352
+  n at which r=0.13 gives two-sided p=0.3: 66
+
+== Fig. 2a: slope of the length curves ==
+  internal (green) log10 value at L = {0.03: 1.77, 0.06: 0.75, 0.1: 0.05, 0.2: -0.9, 0.3: -1.34, 0.4: -1.83, 0.5: -2.09, 0.6: -2.5, 0.7: -2.61, 0.8: -2.82}
+    slope d log10(rate)/d log10(length), 0.05-0.8 of chromosome: -3.17
+    slope d log10(rate)/d log10(length), 0.1-0.4 of chromosome: -3.03
+    slope d log10(rate)/d log10(length), 0.1-0.8 of chromosome: -3.13
+    slope d log10(rate)/d log10(length), 0.03-0.3 of chromosome: -3.27
+  telomere-bounded (black) log10 value at L = {0.03: -0.8, 0.06: -1.16, 0.1: -1.36, 0.2: -1.56, 0.3: -1.55, 0.4: -1.98, 0.5: -1.83, 0.6: -1.85, 0.7: -1.82, 0.8: -1.89}
+    slope d log10(rate)/d log10(length), 0.05-0.8 of chromosome: -0.68
+    slope d log10(rate)/d log10(length), 0.1-0.4 of chromosome: -0.55
+    slope d log10(rate)/d log10(length), 0.1-0.8 of chromosome: -0.46
+    slope d log10(rate)/d log10(length), 0.03-0.3 of chromosome: -0.98
+  printed: internal events 'inversely proportional to their lengths' (slope -1); Supplementary Fig. 2a-b legends give -1.12 and -1.15
+
+== Supplementary Fig. 1c ==
+  dots drawn: 3735 ; caption: 3735 cancers

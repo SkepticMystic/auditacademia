@@ -1,0 +1,73 @@
+read 2026-12-26 from https://repo-prod.prod.sagebase.org/repo/v1
+
+syn1703335  ISAR-GISTIC across PANCAN12 and subsets  (created 2013-03-07, https://www.synapse.org/Synapse:syn1703335)
+   syn2148262  GISTIC_130601                                created 2013-08-15 changed 2013-08-15
+   syn1867658  GISTIC_by_cluster                            created 2013-05-16 changed 2013-05-16
+   syn1713807  GISTIC_by_disease                            created 2013-03-13 changed 2013-09-06
+   syn1713808  GISTIC_by_doubling_status                    created 2013-03-13 changed 2013-09-06
+   syn1703357  GISTIC_on_pancan12                           created 2013-03-07 changed 2013-09-06
+   syn1712130  SCNA Clustering                              created 2013-03-13 changed 2013-03-13
+   syn1720045  absolute_call_summary_130319.xlsx            created 2013-03-20 changed 2013-03-20
+   syn1710466  pancan12.sample_info.txt                     created 2013-03-12 changed 2013-03-20
+   syn1710464  pancan12_absolute.segtab.txt                 created 2013-03-12 changed 2015-08-28
+   syn1710456  pancan12_relative.seg.txt                    created 2013-03-12 changed 2013-03-26
+   syn2203356  published_pancan_analyses                    created 2013-09-06 changed 2013-09-06
+
+syn1703357  GISTIC_on_pancan12  (created 2013-03-07, https://www.synapse.org/Synapse:syn1703357)
+   syn1713368  all_data_by_genes.pancan12.txt               created 2013-03-13 changed 2013-03-20
+   syn1710678  all_lesions.conf_95.pancan12.txt             created 2013-03-12 changed 2013-03-20
+   syn1711454  all_thresholded.by_genes.pancan12.txt        created 2013-03-12 changed 2013-03-20
+   syn1710471  amp_genes.conf_95.pancan12.txt               created 2013-03-12 changed 2013-03-20
+   syn1711361  amp_qplot.pancan12.pdf                       created 2013-03-12 changed 2013-03-20
+   syn1713975  broad_data_by_genes.pancan12.txt             created 2013-03-14 changed 2013-03-20
+   syn1703557  broad_significance_results.pancan12.txt      created 2013-03-07 changed 2013-03-20
+   syn1703590  broad_values_by_arm.pancan12.txt             created 2013-03-07 changed 2013-03-20
+   syn1710473  del_genes.conf_95.pancan12.txt               created 2013-03-12 changed 2013-03-20
+   syn1711363  del_qplot.pancan12.pdf                       created 2013-03-12 changed 2013-03-20
+   syn1713977  focal_data_by_genes.pancan12.txt             created 2013-03-14 changed 2013-03-20
+   syn1713985  focal_input.pancan12.seg.txt                 created 2013-03-14 changed 2013-03-20
+   syn1713987  freqarms_vs_ngenes.pancan12.pdf              created 2013-03-14 changed 2013-03-20
+   syn1713979  raw_copy_number.pancan12.pdf                 created 2013-03-14 changed 2013-03-20
+   syn1713983  regions_track.conf_95.pancan12.bed           created 2013-03-14 changed 2013-03-20
+   syn1711378  sample_cutoffs.pancan12.txt                  created 2013-03-12 changed 2013-03-20
+   syn1713981  scores.pancan12.gistic                       created 2013-03-14 changed 2013-03-20
+
+syn2203662  GISTIC_on_pancan12  (created 2013-09-06, https://www.synapse.org/Synapse:syn2203662)
+   syn2204268  all_data_by_genes.pancan12.txt               created 2013-09-06 changed 2013-09-06
+   syn2204274  all_lesions.conf_95.pancan12.txt             created 2013-09-06 changed 2013-09-06
+   syn2204277  all_thresholded.by_genes.pancan12.txt        created 2013-09-06 changed 2013-09-06
+   syn2204280  amp_genes.conf_95.pancan12.txt               created 2013-09-06 changed 2013-09-06
+   syn2204283  amp_qplot.pancan12.pdf                       created 2013-09-06 changed 2013-09-06
+   syn2204286  broad_data_by_genes.pancan12.txt             created 2013-09-06 changed 2013-09-06
+   syn2204289  broad_significance_results.pancan12.txt      created 2013-09-06 changed 2013-09-06
+   syn2204292  broad_values_by_arm.pancan12.txt             created 2013-09-06 changed 2013-09-06
+   syn2204295  del_genes.conf_95.pancan12.txt               created 2013-09-06 changed 2013-09-06
+   syn2204298  del_qplot.pancan12.pdf                       created 2013-09-06 changed 2013-09-06
+   syn2204301  focal_data_by_genes.pancan12.txt             created 2013-09-06 changed 2013-09-06
+   syn2204325  focal_input.pancan12.seg.txt                 created 2013-09-06 changed 2013-09-06
+   syn2204334  freqarms_vs_ngenes.pancan12.pdf              created 2013-09-06 changed 2013-09-06
+   syn8076349  pancan12_2013_events.150618.txt              created 2017-01-26 changed 2017-01-26
+   syn2204339  raw_copy_number.pancan12.pdf                 created 2013-09-06 changed 2013-09-06
+   syn2204345  regions_track.conf_95.pancan12.bed           created 2013-09-06 changed 2013-09-06
+   syn2204349  sample_cutoffs.pancan12.txt                  created 2013-09-06 changed 2013-09-06
+   syn2204353  scores.pancan12.gistic                       created 2013-09-06 changed 2013-09-06
+
+Lines of the public descriptions that name the paper or the columns
+   syn1703335: #Published Pan-Cancer GISTIC Analysis
+   syn1703335: (Published in [Zack et al., _Nat Genet_. 2013](http://www.nature.com/ng/journal/v45/n10/full/ng.2760.html).)
+   syn1703335: #Frozen GISTIC Analyses
+   syn1703335: (frozen 20-Mar-2013 for Pan-Cancer working group)
+   syn1710466: Tab-delimited text file containing a row for each of the 4957 SNP6 samples considered for the first line GISTIC analysis. Only primary tumors (and blood tumors in the case of LAML) were included from the 5066 SNP6 samples in the f
+   syn1710466: *level_3_qc* - 1 indicates pass of level 3 QC (less than 2000 segments), 0 indicates failure and exclusion of sample
+   syn1710466: *abs_call* - ABSOLUTE call for sample: "call" indicates success, other values indicate various kinds of failures
+   syn1710466: *abs_purity* - ABSOLUTE purity
+   syn1710466: *abs_ploidy* - ABSOLUTE ploidy
+   syn1710466: *abs_doublings* - ABSOLUTE genome doubling call
+   syn1710464: A tab-limited text file containing segmented ABSOLUTE copy number data for 3852 SNP6 copy number samples.
+   syn1713985: A list of copy number segments describing just the focal events present in the data. These are the length-filtered input data used by GISTIC to determine significant regions. The segment amplification/deletion levels are in units 
+
+File requests without an account
+   syn1720045 HTTP 403 Anonymous users have only READ access permission.
+   syn1710466 HTTP 403 Anonymous users have only READ access permission.
+   syn1710456 HTTP 403 Anonymous users have only READ access permission.
+   syn2204268 HTTP 403 Anonymous users have only READ access permission.

@@ -1,0 +1,15 @@
+Anti_correlations_all_SCNAs: 396 rows, lower bound 6051.9976, family sizes that rebuild every q: [6052]
+Anti_correlations_high_level: 108 rows, lower bound 1093.9995, family sizes that rebuild every q: [1094]
+Correlations_all_SCNAs: 40 rows, lower bound 6051.9771, family sizes that rebuild every q: [6052]
+Correlations_high_level: 3 rows, lower bound 1092.6995, family sizes that rebuild every q: [1093, 1094]
+regions <25 genes: 112 cross-chromosome pairs: 5906
+all 140 regions: 9282
+larger regions that appear in the lists: [(130, '5q35.3', 212, 1), (137, '10q25.1', 137, 11)]
+small regions never listed in any list: [(52, '6q21', 4, '6'), (104, 'MLL3', 1, '7')]
+small + those larger regions: 114 regions, 6122 pairs; surplus over 6052 = 70
+  drop 1 never-listed region(s) to reach exactly 6052: []
+  drop 2 never-listed region(s) to reach exactly 6052: []
+  drop 3 never-listed region(s) to reach exactly 6052: []
+  drop any one region to reach exactly 6052: []
+  small + any one larger region = 6052: []
+  small + any two larger regions = 6052: []

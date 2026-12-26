@@ -1,0 +1,23 @@
+peaks 140 small 112
+first tag of first target: large 19, known 35; isolated 28: 10 large (P>= 0.004220), 5 known (P<= 0.059760)  paper: 10 of 28, p=0.004; five of 35, p=0.06
+any tag: large 21, known 36; isolated 28: 12 large (P>= 0.000456), 5 known (P<= 0.047688)  paper: 10 of 28, p=0.004; five of 35, p=0.06
+small known-target peaks with a mutation entry: 8 amp, 12 del; K-tagged gene itself listed: 18 ; exceptions: [(39, 'NKX2-1', ['NFKBIA', 'RALGAPA1']), (120, 'IKZF2', ['ERBB4'])]
+numeric/date gene cells: 48 on 19 sheets; pooled main sheets: [('amp_genes.All_cancer', 'L8'), ('amp_genes.All_cancer', 'BP16'), ('del_genes.All_cancer', 'N12')]
+bold gene cells on the pooled sheets: 39 in columns: Counter({'amp': 24, 'del': 14})
+repeated label in amp 24 PHF12 ['RAB34'] slots 21
+Table 2 gene counts that differ from Table 3 slots: []
+PHF1 in pooled lists: False ; PHF12: [('amp', 24)] ; genes the text names with rearrangements present in amp lists: {'BRD4': True, 'KAT6A': True, 'KAT6B': True, 'NSD1': True, 'PHF1': False}
+Fig. S2e labels with counts: 49
+   figure MCL1 5 -> table [('amp', 'MCL1', 6)]
+   figure MDM4 2 -> table [('amp', 'MDM4', 3)]
+   figure 2q37.3 32 -> table [('del', '2q37.3', 29)]
+   figure PDGFRA 1 -> table [('amp', 'PDGFRA', 3)]
+   figure LINC290 1 -> table []
+   figure FGFR4 14 -> table [('amp', 'NSD1', 22), ('del', '5q35.3', 212)]
+   figure 6p22.3 6 -> table [('amp', 'E2F3', 7)]
+   figure 13q34 11 -> table [('amp', '13q34', 45)]
+   figure 15q15.1 88 -> table [('del', '15q15.1', 4)]
+   figure IGF1R 6 -> table [('amp', 'IGF1R', 9)]
+   figure BRD4 2 -> table [('amp', 'BRD4', 3)]
+   figure STK11 5 -> table [('del', 'STK11', 7)]
+   figure 22q13.32 46 -> table [('del', '22q13.32', 45)]

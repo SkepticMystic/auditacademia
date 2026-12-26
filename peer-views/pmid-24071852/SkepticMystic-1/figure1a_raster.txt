@@ -1,0 +1,4 @@
+two+: 115 separate marks, single-dot area 15 px, lower-bound dots 167; per lineage {'LUAD': 32, 'LUSC': 16, 'HNSC': 10, 'KIRC': 4, 'BRCA': 33, 'BLCA': 6, 'CRC': 13, 'UCEC': 8, 'GBM': 5, 'OV': 41}
+one: 329 separate marks, single-dot area 16 px, lower-bound dots 1105; per lineage {'LUAD': 121, 'LUSC': 134, 'HNSC': 100, 'KIRC': 65, 'BRCA': 189, 'BLCA': 44, 'CRC': 169, 'UCEC': 84, 'GBM': 43, 'OV': 155}
+report (vector dots in the publisher PDF): one 1332, two+ 204, sum 1536 = Supplementary Table 1
+1332/3643 = 0.36563 ; 1536/3847 = 0.39927

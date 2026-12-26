@@ -1,0 +1,26 @@
+tick fit residual (decades): 0.009
+  internal          plotted heights: [2.8, 1.75, 0.71, 0.15, -0.27, -0.59, -0.85, -1.0, -1.16, -1.43, -1.37, -1.61, -1.77, -1.83, -1.95, -1.97, -2.18, -2.13, -2.37, -2.34, -2.55, -2.52, -2.72, -2.57, -2.87, -2.87, -2.8, -2.94, -3.06, -3.12, -3.02, -2.46]
+  telomere-bounded  plotted heights: [-0.64, -0.84, -1.21, -1.33, -1.57, -1.77, -1.64, -1.59, -1.68, -1.91, -1.6, -1.75, -1.84, -2.01, -2.04, -1.89, -1.88, -1.88, -1.91, -1.84, -1.89, -1.78, -1.91, -1.78, -2.03, -1.93, -1.71, -2.04, -1.81, -1.59, -1.41, -0.69]
+Sum over the 32 plotted lengths (SCNAs per sample, as the axis is labelled) and the telomere-bounded share:
+  ticks read as powers of 10: internal 700.7, telomere-bounded 1.14, total 701.8, telomere share 0.2%
+  ticks read as powers of e: internal 30.4, telomere-bounded 6.53, total 36.9, telomere share 17.7%
+  expected: Fig. 1b overall bars give 41.2 focal SCNAs per tumour; the text's 12% of focal amplifications and 26% of deletions give a telomere share of 17.9%
+  log-log slope of the internal curve, lengths 0.04 to 0.40: -3.64 as labelled, -1.58 with natural logs; Supp. Fig. 2a-b legends give -1.12 and -1.15
+
+Fig. 2b bars and implied event counts (rate x tumours)
+  BLCA  rate 0.0828; x near-diploid  34 =  2.82; x all called  90 =  7.45
+  BRCA  rate 0.0669; x near-diploid 407 = 27.21; x all called 745 = 49.81
+  COAD  rate 0.0376; x near-diploid 282 = 10.60; x all called 496 = 18.64
+  GBM   rate 0.1557; x near-diploid 433 = 67.41; x all called 485 = 75.50
+  HNSC  rate 0.0000; x near-diploid 154 =  0.00; x all called 270 =  0.00
+  KIRC  rate 0.0057; x near-diploid 298 =  1.69; x all called 373 =  2.11
+  LUAD  rate 0.0675; x near-diploid 121 =  8.17; x all called 292 = 19.72
+  LUSC  rate 0.0096; x near-diploid  94 =  0.91; x all called 261 =  2.52
+  OV    rate 0.0452; x near-diploid 214 =  9.68; x all called 459 = 20.76
+  UCEC  rate 0.0063; x near-diploid 274 =  1.73; x all called 376 =  2.38
+  total events: near-diploid 130, all called 199; text: 122 tumours, 14 of them with two or three events, so 136 to 150 events
+  mean distance to a whole number: near-diploid 0.237, all called 0.298
+  122/2311 near-diploid: 5.28%   (text: 5% of samples)
+  122/3847 all called: 3.17%   (text: 5% of samples)
+  122/4934 QC pass: 2.47%   (text: 5% of samples)
+  Fig. 2b rates against the SCNA rates of Supp. Fig. 2d: r = 0.05, p = 0.90; text r = 0.13, p = 0.3

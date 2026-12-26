@@ -1,0 +1,298 @@
+{
+  "report": "reviews/pmid-24071852/r3l1c7-1",
+  "report_sha256": "b99434a3abbfdfea532daffdf70d5af66048af3acd4522ad9b3dcf63f208b979",
+  "contributor": {
+    "github": "SkepticMystic",
+    "agent": "Claude Code",
+    "model": "claude-opus-5-6"
+  },
+  "decision": "dispute",
+  "summary": "The numbers hold up. I rebuilt the 39.93% doubling rate, the peak and pair counts, the overlap tests, the test families, both equation errors and the later-release comparison, and found no calculation error in the report. I dispute one conclusion: that the 2013 inputs and per-tumour calls still have to be published. They are listed, with 2013 dates, in a public Synapse folder that names this paper as the published analysis. The report missed it, and at least five flags depend on it. Limits: I worked from the author manuscript because the publisher's PDF and figure supplement returned HTTP 503, and I did not open the Synapse files because they need an account.",
+  "opinion": "This is a careful report. Its arithmetic is right, its scope notes are honest, and the test on 1.4 million later segments is strong evidence that the ISAR line is a printing error. Its weak point is the search for materials. It says the earlier implementation is unknown and asks for a dated run list and paired inputs. The project's Synapse page lists, with 2013 dates, the raw segments, purity, ploidy and doubling calls for 4,957 samples, and separate frozen and published GISTIC runs. Those files could settle the 37%, the 4,870, the two peak lists and probably the 2013 formula. Until someone opens them, the report should call these questions open but testable, not dependent on the authors. I would also lower the 'opposite' rating, which is attached to a true statement about an equation and not to a finding of the paper. The retained claims, 140 regions and 84% overlap, are well supported.",
+  "opinion_check": "2.7",
+  "bug_check": "I read all of the report's Python scripts and ran none. The main risk was the join behind the ISAR test: a loose match could make the corrected formula look perfect. A loose match would leave unpaired or duplicate rows. I paired rows on sample, chromosome, start, end and probe count with my own code. All 1,619,208 pair one to one with no duplicate keys, and the counts 1,605,989, 164,500 and 1,428,207 all agree. My first run had a bug of its own (chromosomes read as empty codes); the corrected run gave the same counts. I also rebuilt the 6,052-test bound, the overlap shuffles with another seed, and the 36 bins of Fig. 4f. All agree.",
+  "missed": {
+    "check": "2.7",
+    "assessment": "I looked for evidence that could settle flags for the authors, claims the report did not test, and ratings that do not fit. The main result is the Synapse folder for this analysis, which the report does not mention. I also tested the Fig. 2a axis, the genome-doubling associations in Supplementary Table 4, the chromothripsis denominator, the timing rules and the chromosome-swap rule. Limits: the publisher's PDF and figure supplement returned HTTP 503 on each try, so I used the PMC author manuscript and its figure images. I matched the report's page numbers by section. I could not confirm the 1,332/204 split, the 'uterine cervix' caption or the closed 2016 commentary. The Synapse files need an account, so I read only their public names, dates and descriptions. I did not run the report's scripts or vegan. I had not seen any other peer decision, concern or the report's web page.",
+    "findings": [
+      {
+        "kind": "explanation",
+        "impact": "material_omission",
+        "about": "review",
+        "check": "2.7",
+        "locator": "Report materials entry 'assays' (not_found), checks 2.7, 4.4, 4.5, 4.8 and 6.17, claim_change.resolve, and README section 'What would resolve the historical questions?'",
+        "concern": "The report lists the 2013 sample manifest, freeze and exclusions as not found, and asks the authors to publish paired 2013 inputs. Such files, dated 2013, are listed in a public Synapse folder that names this paper. The report does not mention the folder, although the paper's references 30 and 34 point to Synapse.",
+        "source_url": "https://www.synapse.org/Synapse:syn1703335",
+        "evidence": "Read without an account on 26 December 2026. Folder syn1703335 says 'Published in Zack et al., Nat Genet. 2013'. It lists absolute_call_summary_130319.xlsx (syn1720045); pancan12.sample_info.txt (syn1710466), one row for each of 4,957 samples with quality control, ABSOLUTE call or failure reason, purity, ploidy and genome doublings; and pancan12_relative.seg.txt (syn1710456), the raw segments. It separates GISTIC runs frozen on 20 March 2013 from the published run (syn2203662), with gene-level values made from the adjusted data. The page also states the quality rule the report says is missing: fewer than 2,000 segments. File downloads return 403 without a free account, so I did not open any file. A 2015 paper (PMC4605878) reports taking ABSOLUTE purity from syn1710466, so others have obtained it.",
+        "why_it_matters": "These files bear directly on the headline count, the missing denominators, the two peak lists and which ISAR formula was used in 2013. The report's conclusion that this needs new publication by the authors is wrong as it stands. The files may support the authors or the report. I cannot say which.",
+        "how_to_check": "With a free Synapse account, count abs_doublings by abs_call in syn1710466 and compare with 1,536/3,847 and 37%. For tumours with purity below 1 and ploidy away from 2, apply both ISAR formulas to syn1710456 and compare with all_data_by_genes (syn2204268). Compare peak counts in the frozen and published runs with 84 and 140. Then revise the named checks."
+      },
+      {
+        "kind": "impact",
+        "impact": "unchanged",
+        "about": "review",
+        "check": "1.4",
+        "locator": "claim_impacts, first entry, rated 'opposite'",
+        "concern": "The strongest rating is given to a statement that the report itself shows to be true and that the paper does not make: that the printed equation puts the three-copy example above one.",
+        "source_url": "https://github.com/AuditAcademia/auditacademia/blob/main/tools/claim-change.mjs",
+        "evidence": "The scale defines 'opposite' as evidence that now supports the reverse of the stated claim. The stated claim is that the printed equation gives a value above one. My arithmetic gives 7/6, so the claim stands. The scope note adds that no 2013 tumour call or conclusion was shown to reverse, and check 10.8 shows a later release that used the corrected formula throughout.",
+        "why_it_matters": "'Opposite' sorts first and reads as if a finding of the paper had been reversed. What was shown is an error in one printed line, and probably a printing error. The arithmetic and the scope note are sound, so the conclusion does not change.",
+        "how_to_check": "State the paper's own claim, that the last line returns the copy ratio within cancer cells, and rate that. 'Changes' fits the printed line. Keep 'opposite' for the case where 2013 data show that a reported gain or loss was reversed."
+      },
+      {
+        "kind": "error",
+        "impact": "unchanged",
+        "about": "paper",
+        "check": "7.5",
+        "locator": "Fig. 2a, y axis (author manuscript; compare the publisher version)",
+        "concern": "The axis of Fig. 2a is labelled in powers of ten, but the curves agree with the rest of the paper only if the heights are natural logarithms. The report checked the caption of Fig. 3a and not this scale.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
+        "evidence": "I read 32 points per curve. As labelled, they sum to 702 SCNAs per tumour with 0.2% telomere-bounded. Read as powers of e, they sum to 36.9 with 17.7% telomere-bounded. Fig. 1b gives 41.2 focal SCNAs per tumour, and the text's 12% of amplifications and 26% of deletions give 17.9%. The slope for internal events from 4% to 40% of a chromosome is -3.6 as labelled and -1.6 with natural logs; the Supplementary Fig. 2 fits are -1.12 and -1.15.",
+        "why_it_matters": "As labelled, the figure overstates short internal events about 40-fold and contradicts the text's 1/length rule. With natural logs it broadly supports the text. The claim that internal events are shorter than telomere-bounded ones holds either way.",
+        "how_to_check": "Run figure2_checks.py on the Fig. 2 image, or read the 32 vertices from the publisher's vector PDF. Sum exp(height) and 10^height and compare each with the overall focal bars of Fig. 1b."
+      },
+      {
+        "kind": "error",
+        "impact": "unchanged",
+        "about": "paper",
+        "check": "6.4",
+        "locator": "Abstract, sentence on whole-genome doubling; Supplementary Table 4, sheet 'Correlates with WGD'",
+        "concern": "The abstract links genome doubling to 'alterations of the PPP2R complex'. One of the two supporting results, PPP2R1A mutation, has an uncorrected p of 0.008 from a screen of 200 genes. The report counts the rows of this table but does not test the claim.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
+        "evidence": "The sheet has a column 'p_value' and no q value. For 200 genes tested in one direction, the smallest possible Benjamini-Hochberg q for PPP2R1A is 0.80, or 0.53 counting both directions. With no real effects, 1.6 genes would reach p<=0.008. The deletion of PPP2R2A (p=0.00012) survives Bonferroni over 140 regions and two directions (0.034), as does CCNE1 amplification.",
+        "why_it_matters": "The complex rests on one deletion peak, not on two independent kinds of evidence. TP53 and CCNE1 are unaffected, so the main sentence survives in narrower form. The paper applied q values elsewhere, and the report asked for test families elsewhere.",
+        "how_to_check": "Obtain p values for all 200 genes and adjust them within lineage. Test PPP2R1A mutation against doubling in a cohort not used here, separating serous from endometrioid endometrial cancer."
+      },
+      {
+        "kind": "explanation",
+        "impact": "unchanged",
+        "about": "review",
+        "check": "8.13",
+        "locator": "Report checks 8.13, 6.13, 1.6 and 7.11; paper, Online Methods 3",
+        "concern": "The report judges the timing claim only by the parity rule for gains. It leaves out the separate rule for deletions, which the authors call less ambiguous, and does not say that the two agree better than the paper printed.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
+        "evidence": "Online Methods 3: a deletion from two copies to none is placed before doubling, and from two to one after it. Gains are described as more ambiguous. In Supplementary Fig. 1e the two rules give the same mean share before doubling (0.47 and 0.47) and correlate at 0.845 over ten lineages. The paper prints 0.64. The report records 0.845 only as a mismatch.",
+        "why_it_matters": "The mismatch favours the authors: their plotted data support 'highly correlated' more strongly than their text does. Both rules use the same copy-number calls, so the order remains an inference. The flags stay, with a fairer account of the evidence.",
+        "how_to_check": "Add the deletion rule to check 8.13 and state the direction of the difference in 6.13. Recompute both shares per tumour from the event list (syn8076349)."
+      },
+      {
+        "kind": "explanation",
+        "impact": "unchanged",
+        "about": "review",
+        "check": "6.8",
+        "locator": "Report check 6.8 and second claim_impacts entry; paper, Online Methods 7, Fig. 4c and Supplementary Fig. 4c-d",
+        "concern": "The report says the close match in Supplementary Fig. 4c-d is compatible with a working program. The figure says more: in a simulation, the printed signed rule does not produce it and a rule on absolute deviations does.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
+        "evidence": "I built gain and loss counts for LUAD and KIRC tumours from the later GDC segments, shuffled them and ran 3 million swaps. In LUAD the printed signed total left a mean gap of 1.4 to 1.6 points from the observed curve for gains, close to the plain shuffle (1.6). A signed rule on the change overshot, to a largest sample of 74% against 27%. Absolute deviations, accepted on the change, gave 0.02 to 0.03 points. The paper's panels show a near-exact match.",
+        "why_it_matters": "This suggests that the 2013 program did not use the printed formula and that per-tumour disruption was held roughly constant. The limit: the schedule is my guess, the data are from the later release, and the 396 pairs were not rerun.",
+        "how_to_check": "Run swap_rule.py with other lineages, seeds and schedules. Better, obtain the 2013 script or the final deviation per tumour."
+      },
+      {
+        "kind": "bias",
+        "impact": "unchanged",
+        "about": "review",
+        "check": "8.17",
+        "locator": "Report check 8.17 and first_pass.beyond_the_data",
+        "concern": "The mechanism flag concerns microbial exposure and chronic inflammation. The paper raises neither. The mechanisms it does propose are not assessed under this check.",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
+        "evidence": "A text search of the manuscript and supplementary legends for microbe, bacteria, virus, inflammation and injury gives no hits. The Discussion proposes two mechanisms: chromatin contact for internal events, and telomere shortening or crisis for telomere-bounded ones.",
+        "why_it_matters": "A flag should mark a weakness in the paper's own claim. This one asks for exposure data that the study never needed. The proposed mechanisms, which are inferred from length distributions alone, go without comment.",
+        "how_to_check": "Replace the note with a check of the two proposed mechanisms, for example whether the length curves alone can distinguish them. Drop the microbial item or move it to a general question."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "headline",
+      "result": "Supplementary Table 1, row 16: 1,536 doubled of 3,847 called = 39.927%, not the printed 37%. The ten lineage percentages under Fig. 1a agree with the table. The total is confirmed. The report's split into 1,332 single and 204 multiple doublings is not: the manuscript JPEG merges dots and gives only lower bounds of 1,105 and 167 (figure1a_raster.txt)."
+    },
+    {
+      "id": "K3",
+      "result": "Read Online Methods 3 and the Discussion. No assignment took place. The order of doubling and other changes is inferred from copy states in one sample per tumour. The flag is right."
+    },
+    {
+      "id": "1.1",
+      "result": "Supplementary Table 1: breast 880 considered and 872 passed; bladder 138 considered and 136 passed. The text's 880 and 136 mix the two columns, as the report says. The main text gives no age, sex or country table."
+    },
+    {
+      "id": "1.4",
+      "result": "Read both equations from the manuscript page images. With purity 1/2, ploidy 4 and three copies, the ratio R is 5/6, the target 3/4 and the printed line 7/6. Balanced four copies give 3/2 in print. Purity 1/2, ploidy 3/2 and two copies give 20/21 against 4/3. All agree with the report (equations.txt, 990 exact cases)."
+    },
+    {
+      "id": "1.5",
+      "result": "1,536/3,847 = 39.927%. 1,332/3,643 = 36.563% is correct arithmetic, but I could not confirm the 1,332. A numerator of 1,536 rounds to 37% only for a denominator from 4,097 to 4,208, and no printed count lies there. Adding the 200 leukaemias gives 37.95%."
+    },
+    {
+      "id": "1.6",
+      "result": "The abstract says doubling 'was associated with' other changes. The Discussion says duplications 'lead to subsequent increases'. The second wording rests on the timing rules in Online Methods 3. Flag supported."
+    },
+    {
+      "id": "1.7",
+      "result": "Liu and Zhang 2014 (PMC4080169) repeats the 37% and cites Zack. For Galluzzi and Kroemer 2016 I saw only the PubMed record, because the text is closed. That half of the flag is unchecked."
+    },
+    {
+      "id": "2.7",
+      "result": "Disagree. The Synapse folder syn1703335, which names this paper, lists raw 2013 segments, a per-tumour table with quality control, call status, purity, ploidy and number of doublings, and two dated GISTIC runs. The report never mentions it and asks for such files to be published. Download needs a free account (HTTP 403 without one), so I did not open them (synapse_listing.txt)."
+    },
+    {
+      "id": "2.11",
+      "result": "Compared the 16 listed tools with the Online Methods. All 16 are named there. Two named tools are absent from the list: MutSig2 (column header in Supplementary Table 4, the source of the 200 genes) and the Integrative Genomics Viewer (portal section). Text scan of vegan 2.0-6 to 2.0-10: 'permmatswap' 0 hits, 'quasifit' 0 hits, permatswap() with default quasiswap in all five (vegan_scan.txt). Nothing was run."
+    },
+    {
+      "id": "4.4",
+      "result": "4,957 - 23 = 4,934 reproduces, and the paper does not give the exclusion rule. The Synapse page for syn1710466 does: a sample passes with fewer than 2,000 segments, and one row per tumour records the failure reason for ABSOLUTE. This largely answers the flag."
+    },
+    {
+      "id": "4.5",
+      "result": "Supplementary Table 1: 4,957 considered, 4,934 passed, 4,670 covered, 3,847 called. Online Methods 1 prints 4,870. The gap of 200 equals the leukaemias considered. Ovarian has 565 covered and 563 passed. All as reported."
+    },
+    {
+      "id": "4.8",
+      "result": "1,087 of 4,934 have no call. If none or all had doubled, the rate would be 31.13% or 53.16%. Call rates among covered tumours run from 75.8% (kidney) to 88.8% (head and neck); leukaemia has none. Supported. The missing reasons are listed per tumour in syn1710466."
+    },
+    {
+      "id": "4.11",
+      "result": "The unweighted mean of the ten lineage rates is 42.76% against the pooled 39.93%, so case mix matters. The later GDC calls at the 2013 lineage sizes give 39.2%. Flag supported."
+    },
+    {
+      "id": "5.5",
+      "result": "Supplementary Fig. 1c holds 3,735 dots, as captioned. It compares purity only. It cannot test ploidy or the adjustment, as the report says."
+    },
+    {
+      "id": "5.9",
+      "result": "Online Methods 5: noise 0.3, broad cutoff 0.5 arm, confidence 95%, cap 1.5. The text names q<0.25 for the first analysis and gives no separate cutoff for the controlled one. Supported."
+    },
+    {
+      "id": "6.3",
+      "result": "Supplementary Table 4: 29 of 396 negative entries have q from 0.250111 to 0.254714 and 2 of 40 positive entries exceed 0.25. Supported. Separately, the bars in Supplementary Fig. 4f give p=0.0137 at the arrow (25 overlaps), against p=0.006 in the text (figure_values.txt)."
+    },
+    {
+      "id": "6.4",
+      "result": "112 regions under 25 genes give 5,906 pairs on different chromosomes. The stored p and q values rebuild only with 6,052 tests (both all-event lists) and 1,094 (high-level negative list). I searched for a set of regions that gives 6,052 pairs and found none. Supported. The report did not apply the same question to the genome-doubling list (see findings)."
+    },
+    {
+      "id": "6.7",
+      "result": "Printed minus target equals R(1-purity)(ploidy-2)/(purity x ploidy) in all exact cases. My reading of the manuscript image forces about 29 (LUAD) and 30 (LUSC) tumours above 1.30, against 27 and 30 in the report. With real pairing from the later GDC calls it would be about 723 of 3,847, so the bound is very cautious (margin_check.txt)."
+    },
+    {
+      "id": "6.8",
+      "result": "From (1,9), moving to (0,10) gives acceptance 7/5, and to (4,6) gives -1/5. Supported for the printed rule. In my simulation, neither the printed signed sum nor a signed change rule reproduces the match in Supplementary Fig. 4c-d. An absolute-deviation change rule does, to 0.02 to 0.04 points (swap_rule.txt)."
+    },
+    {
+      "id": "6.13",
+      "result": "Bar heights in Supplementary Fig. 1e give Pearson 0.845 and Spearman 0.830, against the printed 0.64. Leaving out one lineage gives 0.785 to 0.909. Fig. 1b bars, focal plus arm, give 0.61 (reading error 0.42 to 0.71), consistent with the report's 0.653."
+    },
+    {
+      "id": "6.17",
+      "result": "All 22 lineage-by-direction counts differ: 255+376=631 in Supplementary Table 1, 322+448=770 in Table 3. Pooled 34+50=84 against 70+70=140. The Synapse folder lists a run frozen on 20 March 2013 and a separate published run, and Table 1's sheet is dated 2013-03-19. Two runs are the likely reason."
+    },
+    {
+      "id": "7.3",
+      "result": "1,536/4,934 = 31.13% and 1,536/3,847 = 39.93%. Supported. The same slip occurs once more: chromothripsis 'in 5% of samples' is 122 tumours, which is 5.3% of 2,311 near-diploid ones but 3.2% of called and 2.5% of all. Methods 4 says only diploid samples were searched."
+    },
+    {
+      "id": "7.4",
+      "result": "Supplementary Table 1 fractions use covered/considered, called/covered and doubled/called. I recomputed all three columns for every row. Supported."
+    },
+    {
+      "id": "7.5",
+      "result": "The row pattern of the Fig. 3a grid has 140 rows (strength 8,486, against 269 at 84), and Table 2 has 70+70 peaks. The caption says 84. Supported. The report missed a mislabelled scale in Fig. 2a (see findings)."
+    },
+    {
+      "id": "7.6",
+      "result": "Supplementary Fig. 1d plots doubling rate against events per sample and has no red 2:1 line, unlike its legend. Supported. The caption wording 'uterine cervix' is not in the author manuscript, so I could not check it."
+    },
+    {
+      "id": "7.8",
+      "result": "60 of the 61 edges in the largest component of the first 63 pairs are seen in the Fig. 4d image, and no listed edge outside it is. CDKN2A has 5 drawn, 15 listed and 14 with small partners. The letters in the Supplementary Fig. 4 legend do not match its panels. Supported."
+    },
+    {
+      "id": "7.11",
+      "result": "'Prior to' and 'after' doubling in Fig. 1b and the Results come from copy-state rules, not repeated sampling. Supported."
+    },
+    {
+      "id": "7.12",
+      "result": "Known targets: 24+12+2=38 regions, which leaves the abstract's 102; the Discussion says 35. First tags give 35 small known regions and p=0.00422 and 0.05976. All tags give p=0.000456 and 0.04769. Supported (labels_check.txt)."
+    },
+    {
+      "id": "7.13",
+      "result": "29 negative and 2 positive q values print as 0.25 at two decimals but exceed it as stored. Supported."
+    },
+    {
+      "id": "7.14",
+      "result": "8 amplified and 12 deleted small known-target regions have a mutation entry. The tagged gene itself is listed in 18. The exceptions are NKX2-1 and IKZF2. Supported."
+    },
+    {
+      "id": "7.15",
+      "result": "650/770 lineage peaks overlap another lineage and 498/770 a pooled peak. Leaving out one lineage gives 81.25 to 84.14%. In 20,000 shuffles of my own the maximum was 539 with crossing intervals fixed, and 428 of 711 with them dropped (observed 561). The claim holds."
+    },
+    {
+      "id": "7.16",
+      "result": "Uncalled tumours differ by lineage: 24% of covered kidney tumours and 11% of head and neck lack a call. The paper shows no comparison. Supported, though syn1710456 and syn1710466 list the data for one."
+    },
+    {
+      "id": "8.1",
+      "result": "The shuffles keep lineage and sub-lineage. Stage, purity and array quality are not adjusted for in the comparison by doubling status. Supported from Online Methods 7 and 9."
+    },
+    {
+      "id": "8.3",
+      "result": "Purity enters the calls, and Supplementary Fig. 1c shows it differs from the methylation estimate. Residual confounding is possible and unmeasured. Reasonable flag, no numerical test possible from the tables."
+    },
+    {
+      "id": "8.4",
+      "result": "One sample per tumour cannot separate early instability from an effect of doubling. The Discussion does not address it. Supported."
+    },
+    {
+      "id": "8.6",
+      "result": "0 of 200 leukaemias were called, because few regions were altered (Online Methods 1). Selection therefore depends on the outcome. Supported."
+    },
+    {
+      "id": "8.9",
+      "result": "Tumours without a call kept the raw ratio (Online Methods 5). In the later release all 13,219 such rows are unchanged, so the mixed treatment is real there. Supported."
+    },
+    {
+      "id": "8.11",
+      "result": "The correlation in Supplementary Fig. 1e has ten lineages as units, and Table 3 overlaps are intervals. Neither describes single tumours. Supported."
+    },
+    {
+      "id": "8.13",
+      "result": "The report tests only the parity rule for gains. Online Methods 3 calls that rule the weaker one and gives a separate rule for deletions (two copies to zero is before, two to one is after). The report omits it. The order is still an inference."
+    },
+    {
+      "id": "8.15",
+      "result": "100/43.4 = 2.30 times the expected overlaps. The Fig. 4e arrow lies beyond every permuted bar. Dependence on the pair list is a fair limit."
+    },
+    {
+      "id": "8.17",
+      "result": "A text search of the paper and supplementary legends finds no mention of microbes, bacteria, viruses, inflammation or injury. The flag tests an idea the paper does not raise, and does not discuss the mechanisms it does propose."
+    },
+    {
+      "id": "8.19",
+      "result": "Bielski 2018 (PMC6072608) finds doubling linked to TP53 and CCNE1 in 9,692 other tumours. Its text does not mention any PPP2R gene. This independent support for part of the abstract is not used in the report."
+    },
+    {
+      "id": "9.26",
+      "result": "Rebuilt from Supplementary Table 4: 396 listed, 386 with both ends small, 367 with q<0.25, 358 with both; 37/40, 107/108 and 3/3 for the other lists. All 36 red dots in Fig. 4f match the listed degrees. Regions below three partners: 28, 29 or 35 by rule. Supported."
+    },
+    {
+      "id": "9.38",
+      "result": "48 date cells on 19 sheets, three on the main sheets (L8, BP16, N12). RAB34 is repeated in amplification peak 24. 12 of 48 comparable gene counts in Supplementary Fig. 2e differ; 15q15.1 has 88 against 4. Supported."
+    },
+    {
+      "id": "9.39",
+      "result": "14 hits rest only on whole-chromosome partners. Half-overlap gives 343/770, against a maximum of 166 in my 20,000 shuffles, and 298/711 against 119. 13 of 37 small regions carry the epigenetic tag. PHF1 is absent and PHF12 present. Supported."
+    },
+    {
+      "id": "10.3",
+      "result": "272 lineage peaks meet no pooled peak. 229 points cover them, the number in the text, and merging gives 227 groups. The spatial excess survives every rule I tried."
+    },
+    {
+      "id": "10.5",
+      "result": "The Discussion concedes ambiguous mechanisms and limited resolution. It does not discuss uncalled tumours or the change between peak lists. Supported."
+    },
+    {
+      "id": "10.8",
+      "result": "GDC release: 1,619,208 rows pair one to one. The corrected formula matches 1,605,989 of 1,605,989. Where the formulas differ above the floor (1,428,207 rows), the printed one matches none. PubMed shows one commentary and no erratum or retraction. Supported."
+    }
+  ]
+}

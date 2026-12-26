@@ -1,0 +1,16 @@
+Anti_correlations_all_SCNAs: listed 396, q<0.25 367, both ends <25 genes 386, both rules 358
+Correlations_all_SCNAs: listed 40, q<0.25 38, both ends <25 genes 39, both rules 37
+Anti_correlations_high_level: listed 108, q<0.25 108, both ends <25 genes 107, both rules 107
+Correlations_high_level: listed 3, q<0.25 3, both ends <25 genes 3, both rules 3
+  share of the 5906 eligible pairs: 396 -> 0.0671, 358 -> 0.0606
+  all listed edges: regions with fewer than three partners 28 of 112 (paper: 28)
+  both ends small: regions with fewer than three partners 29 of 112 (paper: 28)
+  both small and q<0.25: regions with fewer than three partners 35 of 112 (paper: 28)
+Fig. 4f red dots found 36; heights read [4, 9, 15, 9, 12, 10, 8, 10, 5, 4, 4, 2, 5, 2, 0, 1, 1, 2, 2, 1, 0, 1, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+  degree counts in Table 4      [4, 9, 15, 9, 12, 10, 8, 10, 5, 4, 4, 2, 5, 2, 0, 1, 1, 2, 2, 1, 0, 1, 0, 0, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+  bins that agree: 36 of 36; largest rounding residual 0.08
+Mutations and peaks associated with genome doubling (Table 4 gives p values only; Methods: 200 genes tested)
+  PPP2R1A p=0.008: smallest possible BH q over 200 genes, positive direction 0.80; both directions 0.53
+  expected number of 200 null genes with p <= 0.008 in one direction: 1.6; chance of at least one: 0.80; chance of at least one besides TP53 with p<=0.008: 0.80
+  PPP2R2A deletion p=0.00012: Bonferroni over 140 regions and two directions 0.034; CCNE1 amplification the same
+Supp. Fig. 1e: r 0.8436, leaving one lineage out 0.785 to 0.909; mean share before doubling 0.47 deletions, 0.47 amplifications; 95% CI for r (Fisher) 0.46 to 0.96
