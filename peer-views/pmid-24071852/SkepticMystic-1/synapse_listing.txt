@@ -52,11 +52,28 @@ syn2203662  GISTIC_on_pancan12  (created 2013-09-06, https://www.synapse.org/Syn
    syn2204349  sample_cutoffs.pancan12.txt                  created 2013-09-06 changed 2013-09-06
    syn2204353  scores.pancan12.gistic                       created 2013-09-06 changed 2013-09-06
 
+Headings on the page of syn1703335 and the items listed under each
+   #Top level files
+      syn1720045 absolute_call_summary_130319.xlsx
+      syn1710466 pancan12.sample_info.txt
+      syn1710464 pancan12_absolute.segtab.txt
+      syn1710456 pancan12_relative.seg.txt
+   #Published Pan-Cancer GISTIC Analysis
+   (Published in [Zack et al., _Nat Genet_. 2013](http://www.nature.com/ng/journal/v45/n10/full/ng.2760.html).)
+      syn2203662 GISTIC_on_pancan12
+   #Frozen GISTIC Analyses
+   (frozen 20-Mar-2013 for Pan-Cancer working group)
+      syn1703357 GISTIC_on_pancan12
+      syn1713807 GISTIC_by_disease
+      syn1713808 GISTIC_by_doubling_status
+   page of syn1703335 last edited 2017-01-26, first line: #Top level files
+   page of syn2203662 last edited 2017-01-26, first line: #Pan-Cancer GISTIC analysis (2015-Aug-15)
+
+All levels of syn1703335: 1645 items
+   names with swap, anneal, pair or correl: []
+   names ending .m, .r, .py, .pl or .sh: ['gistic_on_still_more_clusters_130601.m', 'distance_matrix.r', 'hclust_results.r']
+
 Lines of the public descriptions that name the paper or the columns
-   syn1703335: #Published Pan-Cancer GISTIC Analysis
-   syn1703335: (Published in [Zack et al., _Nat Genet_. 2013](http://www.nature.com/ng/journal/v45/n10/full/ng.2760.html).)
-   syn1703335: #Frozen GISTIC Analyses
-   syn1703335: (frozen 20-Mar-2013 for Pan-Cancer working group)
    syn1710466: Tab-delimited text file containing a row for each of the 4957 SNP6 samples considered for the first line GISTIC analysis. Only primary tumors (and blood tumors in the case of LAML) were included from the 5066 SNP6 samples in the f
    syn1710466: *level_3_qc* - 1 indicates pass of level 3 QC (less than 2000 segments), 0 indicates failure and exclusion of sample
    syn1710466: *abs_call* - ABSOLUTE call for sample: "call" indicates success, other values indicate various kinds of failures

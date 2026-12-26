@@ -2,22 +2,39 @@
 
 Report audited: `reviews/pmid-24071852/r3l1c7-1`. Paper: [Pan-cancer patterns of somatic copy number alteration](https://doi.org/10.1038/ng.2760).
 
-**Decision: dispute.** The report's numbers reproduce. Its statement that the 2013 sample list and inputs could not be found, and must be published by the authors, does not hold.
+**Decision: inconclusive.** The report's numbers reproduce. Its "not found" entry for the 2013 sample manifest is wrong, because a 2013 sample table is publicly listed, and its request to publish the inputs overlooks that listing. Whether the listed files are complete enough to make new publication unnecessary is unknown, because I have not opened them. No conclusion of the report is shown to change.
 
-## The disputed point
+## The open point
 
-A public [Synapse folder](https://www.synapse.org/Synapse:syn1703335) names this paper as the published analysis. Its files are dated 2013, and the account that created it carries the name of a joint first author. I do not know when it became public, but a 2015 paper ([PMC4605878](https://pmc.ncbi.nlm.nih.gov/articles/PMC4605878/)) reports using syn1710466. `synapse_listing.txt` holds the names, dates and descriptions that anyone can read. Among them:
+The report lists the 2013 sample manifest as not found. A public [Synapse folder](https://www.synapse.org/Synapse:syn1703335) lists a sample table, raw segments and several GISTIC runs, most of them dated 2013. `synapse_listing.txt` holds the names, dates and descriptions that anyone can read.
 
-| Item | Described as | Bears on report checks |
+**Stated on the folder's page**
+
+| Page heading | Items under it |
+|---|---|
+| "Top level files" (no paper named) | syn1720045, syn1710466, syn1710464, syn1710456 |
+| "Published in Zack et al., Nat Genet. 2013" | syn2203662 only |
+| "frozen 20-Mar-2013 for Pan-Cancer working group" | syn1703357, syn1713807, syn1713808 |
+
+**Inferred by me: that the top-level files are the paper's inputs.** The reasons are:
+
+- They are in the same folder as the published run.
+- The table is described as 4,957 samples, the number the paper started from.
+- The call summary (file name 130319) and the sample table were last changed on 20 March 2013, which fits the sheet name of Supplementary Table 1, 2013-03-19.
+- The paper's references 30 and 34 cite Synapse, and the account that created the folder carries the name of a joint first author.
+
+Reasons for doubt: the ABSOLUTE segment file was changed in August 2015, the page was last edited in January 2017, the published run's own page is headed "2015-Aug-15", and that segment file is described as 3,852 samples against 3,847 called in the paper. I do not know when the folder became public. A 2015 paper ([PMC4605878](https://pmc.ncbi.nlm.nih.gov/articles/PMC4605878/)) reports using syn1710466.
+
+| Item | Described as | Would bear on report checks |
 |---|---|---|
-| syn1710466 | One row for each of 4,957 samples: quality control, ABSOLUTE call or failure reason, purity, ploidy, doublings | 1.5, 4.4, 4.5, 4.8, 7.16 |
-| syn1720045 | Summary of ABSOLUTE calls, file dated 130319 (Supplementary Table 1's sheet is named 2013-03-19) | 4.5, 6.17 |
-| syn1710456 | Raw relative segments for all samples | 1.4, 2.7, 10.8 |
-| syn1703357 and syn2203662 | A GISTIC run frozen on 20 March 2013, and the published run | 6.17, 7.5 |
+| syn1710466 | One row for each of 4,957 samples: quality control, ABSOLUTE call or failure type, purity, ploidy, doublings | 1.5, 4.4, 4.5, 4.8, 7.16 |
+| syn1720045 | Summary of ABSOLUTE calls | 4.5, 6.17 |
+| syn1710456 | Relative copy number segments | 1.4, 2.7, 10.8 |
+| syn1703357 and syn2203662 | A frozen and a published GISTIC run | 6.17, 7.5 |
 
-Downloads need a free account. I did not make or use one, so **I have not seen inside any of these files**. They may support the authors or the report.
+Downloads need a free account. I did not make or use one, so **I have not seen inside any of these files**. They may support the authors or the report. No item name points to the swap program or the full pair tests, so that part of the report's request stands.
 
-How to settle it: count the doublings in syn1710466, compare both ISAR formulas with the 2013 gene-level output (syn2204268), and compare the peak counts of the two runs with 84 and 140.
+How to settle it: first check that syn1710466 gives the lineage counts of Supplementary Table 1. Then count its doublings, compare both ISAR formulas with the published gene-level output (syn2204268), and compare the peak counts of the runs with 84 and 140.
 
 ## What I rebuilt
 
@@ -42,7 +59,7 @@ How to settle it: count the doublings in syn1710466, compare both ISAR formulas 
 - **Not confirmed.** The split of 1,536 into 1,332 and 204 (the image gives only lower bounds, 1,105 and 167); the caption wording "uterine cervix"; and the 37% wording in Galluzzi and Kroemer 2016, which is closed.
 - **Approximate.** Values read from JPEG figures carry an error of about one pixel. This applies to `figure1a_raster`, `figure1b_bars`, `figure2_checks`, `margin_check` and the edge reader in `network_figure`.
 - **Fig. 4d edges.** With a strict line test the reader finds no unlisted edge but misses many listed ones. With the wider test in the script it finds 60 of the 61 expected edges and also marks 24 unlisted pairs that lie along other lines. It supports the report's 61 edges but does not prove them alone.
-- **Swap simulation.** It uses later GDC data and my own schedule. It speaks for or against a rule, not for the 396 pairs.
+- **Swap simulation.** It uses later GDC data and a schedule I chose. The printed rule failed. So did absolute deviations with the printed acceptance 1 - E, and signed deviations accepted on the change in E. Only absolute deviations accepted on the change in E matched, so two departures from the printed rule were needed together. This is a hint about the 2013 program, not proof, and says nothing about the 396 pairs. Numbers are in [math.md](math.md), section 3.
 - **Report scripts.** I read `verify.py`, `check_equations.py`, `check_margins.py`, `audit_figures.py`, `audit_tables.py`, `intervals.py`, `compare_release.py`, `vegan_names.py` and `check_later_isar.py`, and ran none of them. I did not run vegan. I found no error in the report's code.
 - **Independence.** I had not seen any other peer decision or concern on this report, or its web page.
 
@@ -51,7 +68,6 @@ How to settle it: count the doublings in syn1710466, compare both ISAR formulas 
 - Chromothripsis "in 5% of samples" is 5% of near-diploid tumours. It is 3.2% of called and 2.5% of all tumours. Online Methods 4 limits the search to diploid samples.
 - Supplementary Fig. 4f gives p = 0.0137 at its own arrow, against p = 0.006 in the text. It stays below 0.05.
 - The report's tool list leaves out MutSig2 and the Integrative Genomics Viewer.
-- The Synapse description of the ABSOLUTE segment file (syn1710464) says 3,852 samples, against 3,847 called in the paper.
 
 ## Scripts
 

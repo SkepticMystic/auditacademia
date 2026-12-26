@@ -41,6 +41,18 @@ For baseline counts b and proposed counts x, E is the sum of (x - b) / (b + 1), 
 - (1, 9) to (4, 6): 3/2 - 3/10 = 6/5, so 1 - E = -1/5
 - (10, 10) to (15, 5): 5/11 - 5/11 = 0, so a large change goes unpunished
 
+Simulation (`swap_rule.txt`): 3 million proposed swaps on later GDC data, with a temperature schedule I chose. Each cell is the mean gap from the observed curve in percentage points, gains / losses.
+
+| Deviations | Accepted with | LUAD, seed 1 | LUAD, seed 2 | KIRC, seed 1 |
+|---|---|---|---|---|
+| none (plain shuffle) | - | 1.56 / 2.00 | 1.66 / 2.09 | 0.29 / 0.40 |
+| signed, as printed | 1 - E, as printed | 1.43 to 1.59 / 1.48 to 1.97 | 1.36 to 1.43 / 1.53 to 1.68 | 0.22 to 0.25 / 0.18 to 0.27 |
+| absolute | 1 - E, as printed | 1.38 to 1.42 / 1.73 to 1.80 | 1.39 to 1.40 / 1.79 to 1.89 | 0.18 to 0.21 / 0.24 to 0.43 |
+| signed, as printed | change in E | 4.76 / 5.92 | 4.78 / 5.91 | 1.27 / 2.18 |
+| absolute | change in E | 0.02 / 0.03 | 0.02 / 0.02 | 0.03 / 0.04 |
+
+Ranges cover three temperature caps. Either departure from the printed rule fails alone, and only the two together match. The runs with 1 - E may depend on the schedule: with absolute deviations they stopped at totals of 1,058 to 9,850, against 4 to 11 for the last row. The simulation therefore does not identify the rule used in 2013.
+
 ## 4. Doubling rate (checks 1.5, 4.8, 7.3)
 
 - 1,536 / 3,847 = 0.39927

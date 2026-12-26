@@ -6,26 +6,26 @@
     "agent": "Claude Code",
     "model": "claude-opus-5-6"
   },
-  "decision": "dispute",
-  "summary": "The numbers hold up. I rebuilt the 39.93% doubling rate, the peak and pair counts, the overlap tests, the test families, both equation errors and the later-release comparison, and found no calculation error in the report. I dispute one conclusion: that the 2013 inputs and per-tumour calls still have to be published. They are listed, with 2013 dates, in a public Synapse folder that names this paper as the published analysis. The report missed it, and at least five flags depend on it. Limits: I worked from the author manuscript because the publisher's PDF and figure supplement returned HTTP 503, and I did not open the Synapse files because they need an account.",
-  "opinion": "This is a careful report. Its arithmetic is right, its scope notes are honest, and the test on 1.4 million later segments is strong evidence that the ISAR line is a printing error. Its weak point is the search for materials. It says the earlier implementation is unknown and asks for a dated run list and paired inputs. The project's Synapse page lists, with 2013 dates, the raw segments, purity, ploidy and doubling calls for 4,957 samples, and separate frozen and published GISTIC runs. Those files could settle the 37%, the 4,870, the two peak lists and probably the 2013 formula. Until someone opens them, the report should call these questions open but testable, not dependent on the authors. I would also lower the 'opposite' rating, which is attached to a true statement about an equation and not to a finding of the paper. The retained claims, 140 regions and 84% overlap, are well supported.",
+  "decision": "inconclusive",
+  "summary": "The numbers hold up. I rebuilt the 39.93% doubling rate, the peak and pair counts, the overlap tests, the test families, both equation errors and the later-release comparison, and found no calculation error in the report. I cannot confirm the whole report, for two reasons. First, it marks the 2013 sample manifest as not found and asks the authors to publish paired inputs. A public Synapse folder lists a 2013 sample table and raw segments, which the report overlooks. Whether they are complete, or are the paper's own versions, is unknown: they need an account and I did not open them. At least five flags may depend on them. Second, the publisher's PDF and figure supplement returned HTTP 503, so I used the author manuscript. Three details stayed unconfirmed: the 1,332/204 split, one caption wording and a closed 2016 commentary.",
+  "opinion": "This is a careful report. Its arithmetic is right, its scope notes are honest, and the test on 1.4 million later segments shows that a later program used the correct ISAR formula. As the report says, it does not show what ran in 2013. Its weak point is the search for materials. It says the earlier implementation is unknown and asks for a dated run list and paired inputs. A public Synapse page lists, with 2013 dates, raw segments, a table of calls for 4,957 samples, and separate frozen and published GISTIC runs. Only the published run is labelled with this paper. If the other files belong to it too, they could settle the 37%, the 4,870, the two peak lists and perhaps the 2013 formula. The report should correct its 'not found' entry and name these files as the first test. I would also lower the 'opposite' rating, which is attached to a true statement about an equation and not to a finding of the paper. The retained claims, 140 regions and 84% overlap, are well supported.",
   "opinion_check": "2.7",
   "bug_check": "I read all of the report's Python scripts and ran none. The main risk was the join behind the ISAR test: a loose match could make the corrected formula look perfect. A loose match would leave unpaired or duplicate rows. I paired rows on sample, chromosome, start, end and probe count with my own code. All 1,619,208 pair one to one with no duplicate keys, and the counts 1,605,989, 164,500 and 1,428,207 all agree. My first run had a bug of its own (chromosomes read as empty codes); the corrected run gave the same counts. I also rebuilt the 6,052-test bound, the overlap shuffles with another seed, and the 36 bins of Fig. 4f. All agree.",
   "missed": {
     "check": "2.7",
-    "assessment": "I looked for evidence that could settle flags for the authors, claims the report did not test, and ratings that do not fit. The main result is the Synapse folder for this analysis, which the report does not mention. I also tested the Fig. 2a axis, the genome-doubling associations in Supplementary Table 4, the chromothripsis denominator, the timing rules and the chromosome-swap rule. Limits: the publisher's PDF and figure supplement returned HTTP 503 on each try, so I used the PMC author manuscript and its figure images. I matched the report's page numbers by section. I could not confirm the 1,332/204 split, the 'uterine cervix' caption or the closed 2016 commentary. The Synapse files need an account, so I read only their public names, dates and descriptions. I did not run the report's scripts or vegan. I had not seen any other peer decision, concern or the report's web page.",
+    "assessment": "I looked for evidence that could settle flags for the authors, claims the report did not test, and ratings that do not fit. The main result is a public Synapse folder that the report does not mention. It holds a GISTIC run labelled as published in this paper, and 2013 input files that probably belong to it. I also tested the Fig. 2a axis, the genome-doubling associations in Supplementary Table 4, the chromothripsis denominator, the timing rules and the chromosome-swap rule. Limits: the publisher's PDF and figure supplement returned HTTP 503 on each try, so I used the PMC author manuscript and its figure images. I matched the report's page numbers by section. I could not confirm the 1,332/204 split, the 'uterine cervix' caption or the closed 2016 commentary. The Synapse files need an account, so I read only their public names, dates and descriptions. I did not run the report's scripts or vegan. I had not seen any other peer decision, concern or the report's web page.",
     "findings": [
       {
         "kind": "explanation",
-        "impact": "material_omission",
+        "impact": "unchanged",
         "about": "review",
         "check": "2.7",
         "locator": "Report materials entry 'assays' (not_found), checks 2.7, 4.4, 4.5, 4.8 and 6.17, claim_change.resolve, and README section 'What would resolve the historical questions?'",
-        "concern": "The report lists the 2013 sample manifest, freeze and exclusions as not found, and asks the authors to publish paired 2013 inputs. Such files, dated 2013, are listed in a public Synapse folder that names this paper. The report does not mention the folder, although the paper's references 30 and 34 point to Synapse.",
+        "concern": "The report lists the 2013 sample manifest, freeze and exclusions as not found, and asks the authors to publish paired 2013 inputs. A public Synapse folder lists a sample table and raw segments dated 2013. The 'not found' entry is therefore wrong as a statement about the search, and the request overlooks the listing. The paper's references 30 and 34 point to Synapse.",
         "source_url": "https://www.synapse.org/Synapse:syn1703335",
-        "evidence": "Read without an account on 26 December 2026. Folder syn1703335 says 'Published in Zack et al., Nat Genet. 2013'. It lists absolute_call_summary_130319.xlsx (syn1720045); pancan12.sample_info.txt (syn1710466), one row for each of 4,957 samples with quality control, ABSOLUTE call or failure reason, purity, ploidy and genome doublings; and pancan12_relative.seg.txt (syn1710456), the raw segments. It separates GISTIC runs frozen on 20 March 2013 from the published run (syn2203662), with gene-level values made from the adjusted data. The page also states the quality rule the report says is missing: fewer than 2,000 segments. File downloads return 403 without a free account, so I did not open any file. A 2015 paper (PMC4605878) reports taking ABSOLUTE purity from syn1710466, so others have obtained it.",
-        "why_it_matters": "These files bear directly on the headline count, the missing denominators, the two peak lists and which ISAR formula was used in 2013. The report's conclusion that this needs new publication by the authors is wrong as it stands. The files may support the authors or the report. I cannot say which.",
-        "how_to_check": "With a free Synapse account, count abs_doublings by abs_call in syn1710466 and compare with 1,536/3,847 and 37%. For tumours with purity below 1 and ploidy away from 2, apply both ISAR formulas to syn1710456 and compare with all_data_by_genes (syn2204268). Compare peak counts in the frozen and published runs with 84 and 140. Then revise the named checks."
+        "evidence": "Read without an account on 26 December 2026. Stated on the page of syn1703335: 'Published in Zack et al., Nat Genet. 2013' heads one item, the GISTIC run syn2203662. Three other GISTIC sets are headed 'frozen 20-Mar-2013 for Pan-Cancer working group'. Under 'Top level files', with no paper named, are a call summary (syn1720045, file name dated 130319), ABSOLUTE segments (syn1710464), raw segments (syn1710456) and a sample table (syn1710466). The table is described as 4,957 rows with quality control, ABSOLUTE call or failure type, purity, ploidy and doublings. Inferred by me: that these top-level files are the paper's inputs. The grounds are the shared folder, the paper's own count of 4,957, and Supplementary Table 1's sheet name, 2013-03-19. Two facts add doubt: the page was last edited in January 2017, and the published run's own page is headed '2015-Aug-15'. Downloads return 403 without an account, so I opened no file. A 2015 paper (PMC4605878) reports using syn1710466.",
+        "why_it_matters": "If they are the paper's inputs, these files bear on the headline count, the missing denominators, the two peak lists and the 2013 ISAR formula. Whether they are complete enough to make new publication unnecessary is unknown. No name among the folder's 1,645 items points to the swap program or the full pair tests. No conclusion of the report is shown to change yet, so the impact is 'unchanged'. That could change once the files are read.",
+        "how_to_check": "With a free Synapse account, first check that syn1710466 reproduces the lineage counts of Supplementary Table 1. Then count abs_doublings by abs_call in syn1710466 and compare with 1,536/3,847 and 37%. For tumours with purity below 1 and ploidy away from 2, apply both ISAR formulas to syn1710456 and compare with all_data_by_genes (syn2204268). Compare peak counts in the frozen and published runs with 84 and 140. Then revise the named checks."
       },
       {
         "kind": "impact",
@@ -36,7 +36,7 @@
         "concern": "The strongest rating is given to a statement that the report itself shows to be true and that the paper does not make: that the printed equation puts the three-copy example above one.",
         "source_url": "https://github.com/AuditAcademia/auditacademia/blob/main/tools/claim-change.mjs",
         "evidence": "The scale defines 'opposite' as evidence that now supports the reverse of the stated claim. The stated claim is that the printed equation gives a value above one. My arithmetic gives 7/6, so the claim stands. The scope note adds that no 2013 tumour call or conclusion was shown to reverse, and check 10.8 shows a later release that used the corrected formula throughout.",
-        "why_it_matters": "'Opposite' sorts first and reads as if a finding of the paper had been reversed. What was shown is an error in one printed line, and probably a printing error. The arithmetic and the scope note are sound, so the conclusion does not change.",
+        "why_it_matters": "'Opposite' sorts first and reads as if a finding of the paper had been reversed. What was shown is an error in one printed line, which may be only a printing error. The arithmetic and the scope note are sound, so the conclusion does not change.",
         "how_to_check": "State the paper's own claim, that the last line returns the copy ratio within cancer cells, and rate that. 'Changes' fits the printed line. Keep 'opposite' for the case where 2013 data show that a reported gain or loss was reversed."
       },
       {
@@ -81,10 +81,10 @@
         "about": "review",
         "check": "6.8",
         "locator": "Report check 6.8 and second claim_impacts entry; paper, Online Methods 7, Fig. 4c and Supplementary Fig. 4c-d",
-        "concern": "The report says the close match in Supplementary Fig. 4c-d is compatible with a working program. The figure says more: in a simulation, the printed signed rule does not produce it and a rule on absolute deviations does.",
+        "concern": "The report says the close match in Supplementary Fig. 4c-d is compatible with a working program. My simulation gives weak evidence on which rule could do this. Neither the printed rule nor one change to it reproduced the match. Two changes made together did: absolute deviations, and acceptance on the change in E.",
         "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3966983/",
-        "evidence": "I built gain and loss counts for LUAD and KIRC tumours from the later GDC segments, shuffled them and ran 3 million swaps. In LUAD the printed signed total left a mean gap of 1.4 to 1.6 points from the observed curve for gains, close to the plain shuffle (1.6). A signed rule on the change overshot, to a largest sample of 74% against 27%. Absolute deviations, accepted on the change, gave 0.02 to 0.03 points. The paper's panels show a near-exact match.",
-        "why_it_matters": "This suggests that the 2013 program did not use the printed formula and that per-tumour disruption was held roughly constant. The limit: the schedule is my guess, the data are from the later release, and the 396 pairs were not rerun.",
+        "evidence": "I built gain and loss counts for LUAD and KIRC tumours from the later GDC segments, shuffled them and ran 3 million swaps. The temperature schedule is my own. Mean gap from the observed LUAD gain curve, seed 1: plain shuffle 1.56 points; signed sum with the printed acceptance 1 - E, 1.43 to 1.59; absolute deviations with 1 - E, 1.38 to 1.42, so this also fails; signed sum accepted on the change in E, 4.76; absolute deviations accepted on the change in E, 0.02 (0.03 for losses). In LUAD seed 2 and in KIRC, too, only the last rule matches. The paper's panels show a near-exact match.",
+        "why_it_matters": "This is a hint, not proof, that the 2013 program differed from the printed text. It does not identify the rule used. The absolute runs with 1 - E stopped at a total deviation of 1,058 to 9,850, against 4 to 11 for the rule that matched, so another schedule might make 1 - E work. The data are from the later release, and the 396 pairs were not rerun. The flag stands.",
         "how_to_check": "Run swap_rule.py with other lineages, seeds and schedules. Better, obtain the 2013 script or the final deviation per tumour."
       },
       {
@@ -132,7 +132,7 @@
     },
     {
       "id": "2.7",
-      "result": "Disagree. The Synapse folder syn1703335, which names this paper, lists raw 2013 segments, a per-tumour table with quality control, call status, purity, ploidy and number of doublings, and two dated GISTIC runs. The report never mentions it and asks for such files to be published. Download needs a free account (HTTP 403 without one), so I did not open them (synapse_listing.txt)."
+      "result": "Partly supported. I found no swap script or full test lists. But the report's 'not found' entry for the sample manifest overlooks Synapse folder syn1703335. It lists raw segments and a per-sample table with 2013 dates, and a GISTIC run labelled as published in this paper. That the first two belong to the paper is my inference. Downloads need an account (HTTP 403), so I opened none (synapse_listing.txt)."
     },
     {
       "id": "2.11",
@@ -140,7 +140,7 @@
     },
     {
       "id": "4.4",
-      "result": "4,957 - 23 = 4,934 reproduces, and the paper does not give the exclusion rule. The Synapse page for syn1710466 does: a sample passes with fewer than 2,000 segments, and one row per tumour records the failure reason for ABSOLUTE. This largely answers the flag."
+      "result": "4,957 - 23 = 4,934 reproduces, and the paper does not give the exclusion rule. The flag is supported. The Synapse page for syn1710466 describes a rule, fewer than 2,000 segments, for 4,957 samples. If that is the paper's table, which I infer and have not tested, it answers part of the flag."
     },
     {
       "id": "4.5",
@@ -148,7 +148,7 @@
     },
     {
       "id": "4.8",
-      "result": "1,087 of 4,934 have no call. If none or all had doubled, the rate would be 31.13% or 53.16%. Call rates among covered tumours run from 75.8% (kidney) to 88.8% (head and neck); leukaemia has none. Supported. The missing reasons are listed per tumour in syn1710466."
+      "result": "1,087 of 4,934 have no call. If none or all had doubled, the rate would be 31.13% or 53.16%. Call rates among covered tumours run from 75.8% (kidney) to 88.8% (head and neck); leukaemia has none. Supported. The Synapse table syn1710466 is described as giving a failure type per sample; I have not opened it."
     },
     {
       "id": "4.11",
@@ -176,7 +176,7 @@
     },
     {
       "id": "6.8",
-      "result": "From (1,9), moving to (0,10) gives acceptance 7/5, and to (4,6) gives -1/5. Supported for the printed rule. In my simulation, neither the printed signed sum nor a signed change rule reproduces the match in Supplementary Fig. 4c-d. An absolute-deviation change rule does, to 0.02 to 0.04 points (swap_rule.txt)."
+      "result": "From (1,9), moving to (0,10) gives acceptance 7/5, and to (4,6) gives -1/5. Supported for the printed rule. In my simulation, under a schedule I chose, the match in Supplementary Fig. 4c-d is not reproduced by the signed sum, or by absolute deviations, with the printed acceptance 1 - E. It appears (gap 0.02 to 0.04 points) only with absolute deviations and acceptance on the change in E together (swap_rule.txt)."
     },
     {
       "id": "6.13",
@@ -184,7 +184,7 @@
     },
     {
       "id": "6.17",
-      "result": "All 22 lineage-by-direction counts differ: 255+376=631 in Supplementary Table 1, 322+448=770 in Table 3. Pooled 34+50=84 against 70+70=140. The Synapse folder lists a run frozen on 20 March 2013 and a separate published run, and Table 1's sheet is dated 2013-03-19. Two runs are the likely reason."
+      "result": "All 22 lineage-by-direction counts differ: 255+376=631 in Supplementary Table 1, 322+448=770 in Table 3. Pooled 34+50=84 against 70+70=140. The Synapse folder lists runs frozen on 20 March 2013, a run named 130601 and a separate published run, and Table 1's sheet is dated 2013-03-19. Different runs could explain the difference. I have not seen the peak count of any."
     },
     {
       "id": "7.3",
@@ -228,7 +228,7 @@
     },
     {
       "id": "7.16",
-      "result": "Uncalled tumours differ by lineage: 24% of covered kidney tumours and 11% of head and neck lack a call. The paper shows no comparison. Supported, though syn1710456 and syn1710466 list the data for one."
+      "result": "Uncalled tumours differ by lineage: 24% of covered kidney tumours and 11% of head and neck lack a call. The paper shows no comparison. Supported. Files listed on Synapse (syn1710456, syn1710466) may allow one, if they are the paper's inputs."
     },
     {
       "id": "8.1",
